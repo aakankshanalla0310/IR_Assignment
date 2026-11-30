@@ -2,6 +2,8 @@
 Information Retrieval - Assignment 1 : end-to-end Streamlit application
 Run:  streamlit run app.py
 """
+
+
 import os, glob, json, hashlib, random, time
 import pandas as pd
 import streamlit as st
