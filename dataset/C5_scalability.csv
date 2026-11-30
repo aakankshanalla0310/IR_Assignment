@@ -1,0 +1,6 @@
+title,sentence_no,sentence
+Scalability,1,Scalability is the ability of a system to handle growing load.
+Scalability,2,"Vertical scaling adds resources to one machine, whereas horizontal scaling adds more machines behind a load balancer."
+Scalability,3,Caching and asynchronous queues absorb traffic spikes.
+Scalability,4,Autoscaling policies add or remove servers according to metrics such as CPU usage.
+Scalability,5,Monitoring dashboards show when a service approaches its limits.

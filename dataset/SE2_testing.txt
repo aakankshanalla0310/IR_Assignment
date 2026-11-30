@@ -1,0 +1,3 @@
+Software Testing
+
+Software testing finds defects before users do. Unit tests check small functions, integration tests check how components work together, and end-to-end tests simulate user journeys. Automated tests run on every commit in a continuous integration pipeline. Test coverage shows which code was executed, but high coverage does not guarantee correctness. Developers fix failing tests before merging changes.

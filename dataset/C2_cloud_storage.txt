@@ -1,0 +1,3 @@
+Cloud Storage
+
+Cloud storage services keep files on remote servers that are accessed over the Internet. Object storage scales to billions of files and replicates them across several data centers for durability. Pricing depends on the volume stored, the number of requests and the data transferred out. Cloud storage costs can surprise teams that never delete old data. Lifecycle rules move rarely used files to cheaper tiers.

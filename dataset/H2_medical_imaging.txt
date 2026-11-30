@@ -1,0 +1,3 @@
+Medical Imaging
+
+Medical imaging includes X-ray, CT, MRI and ultrasound. Deep learning systems can detect tumours and fractures in images, sometimes matching the accuracy of specialists. Radiologists still review the results because algorithms can fail on unusual cases. Large annotated image collections are required to train the models. Image retrieval systems help doctors find similar past cases.

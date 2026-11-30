@@ -1,0 +1,6 @@
+title,sentence_no,sentence
+Genomics,1,Genomics studies the complete set of genes of an organism.
+Genomics,2,"Sequencing machines read millions of DNA fragments, and bioinformatics pipelines align them to a reference genome."
+Genomics,3,Genetic variants help to explain diseases and to choose treatments.
+Genomics,4,"Storing and searching genome data requires efficient indexes, such as suffix arrays."
+Genomics,5,Privacy is critical because DNA identifies relatives as well.

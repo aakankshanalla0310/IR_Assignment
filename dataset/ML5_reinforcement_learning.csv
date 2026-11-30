@@ -1,0 +1,5 @@
+title,sentence_no,sentence
+Reinforcement Learning,1,Reinforcement learning trains an agent to take actions in an environment so that the cumulative reward is maximized.
+Reinforcement Learning,2,The agent explores different actions and learns a policy from the rewards it receives.
+Reinforcement Learning,3,"Games, robotics and recommendation systems are typical applications."
+Reinforcement Learning,4,"Machine learning models trained with reinforcement learning need many interactions, which can be expensive in the real world."

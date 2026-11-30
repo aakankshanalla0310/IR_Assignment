@@ -1,0 +1,3 @@
+Routing
+
+Routers forward packets toward their destination using routing tables. Link-state protocols such as OSPF let every router learn the full topology, whereas distance-vector protocols exchange routes with neighbours only. BGP connects the autonomous systems that make up the Internet. A routing failure can make large parts of the network unreachable. Engineers monitor routes continuously.

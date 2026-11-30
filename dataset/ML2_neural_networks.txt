@@ -1,0 +1,3 @@
+Neural Networks
+
+A neural network is composed of layers of connected units that transform an input into an output. During training, backpropagation computes gradients and an optimizer updates the weights. Deep networks with many layers learn state-of-the-art representations for images, speech and text. Training deep networks requires large datasets and powerful GPUs. Dropout and batch normalization make the training more stable.

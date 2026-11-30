@@ -1,0 +1,3 @@
+Inverted Index
+
+An inverted index is the core data structure of every search engine. For each term in the vocabulary the index stores a postings list, which records the documents that contain the term and often the frequency of the term in each document. Building the inverted index requires tokenization, normalization and sorting of term-document pairs. Compressed postings lists reduce disk usage and speed up query processing. Large web search systems partition the index across many machines so that queries can be answered in milliseconds.

@@ -1,0 +1,3 @@
+Tokenization and Normalization
+
+Tokenization splits text into words, punctuation marks and sometimes subwords. Languages such as Chinese have no spaces, so segmentation is harder. Hyphenated words like state-of-the-art and apostrophes in contractions require careful rules. After tokenization, text is usually lowercased and normalized. Stemming and lemmatization reduce inflected words such as running and ran to a common base form. Stop words such as the and of are often removed.

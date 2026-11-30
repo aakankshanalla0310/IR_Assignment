@@ -1,0 +1,3 @@
+TCP/IP
+
+The Internet protocol suite is built on TCP and IP. IP routes packets between hosts, while TCP provides reliable, ordered delivery by retransmitting lost packets. Congestion control prevents senders from overwhelming the network. Each device receives an IP address, and the domain name system translates readable names into addresses. Packet switching allows many users to share the same links.

@@ -1,0 +1,3 @@
+Electronic Health Records
+
+Electronic health records replace paper charts with digital patient histories. Doctors can see diagnoses, prescriptions and laboratory results from any clinic, which reduces duplicate tests and medication errors. Standards such as HL7 and FHIR allow systems from different vendors to exchange data. Patient privacy must be protected with access controls and audit logs. Searching clinical notes is difficult because of abbreviations and misspellings.

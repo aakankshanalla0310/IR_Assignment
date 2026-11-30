@@ -1,0 +1,6 @@
+title,sentence_no,sentence
+Code Review,1,Code review improves the quality of software.
+Code Review,2,"A reviewer reads the changes of a colleague, looks for bugs, security problems and unclear names, and suggests improvements."
+Code Review,3,Reviews also spread knowledge across the team.
+Code Review,4,Small changes are reviewed faster and more carefully than huge ones.
+Code Review,5,Static analysis tools catch simple mistakes automatically so that reviewers can focus on design.

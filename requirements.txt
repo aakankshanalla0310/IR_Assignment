@@ -1,0 +1,9 @@
+streamlit>=1.40
+pandas>=2.0
+numpy>=1.24
+nltk>=3.8
+pypdf>=4.0
+python-docx>=1.0
+openpyxl>=3.1
+# only needed to regenerate the sample dataset (build_dataset.py):
+reportlab>=4.0

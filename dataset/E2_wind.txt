@@ -1,0 +1,3 @@
+Wind Power
+
+Wind turbines transform the kinetic energy of moving air into electricity. Offshore wind farms benefit from stronger and steadier winds but are costly to build and maintain. Turbines are placed in arrays, and engineers model the wake effects between them. Wind power varies with the weather, which requires flexible backup generation or storage. Blades are increasingly recycled at the end of their life.

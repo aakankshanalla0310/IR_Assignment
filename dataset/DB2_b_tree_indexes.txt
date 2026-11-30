@@ -1,0 +1,3 @@
+B-Tree Indexes
+
+Databases use B-tree indexes to find rows quickly without scanning a whole table. A B-tree is a balanced multi-way tree whose nodes hold many keys, which keeps the tree shallow and reduces disk reads. Insertion splits full nodes and propagates the split upward. Binary search trees are simpler but can become unbalanced and slow. Range queries are efficient because the keys are stored in sorted order.

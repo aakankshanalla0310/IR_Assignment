@@ -1,0 +1,3 @@
+Authentication
+
+Authentication verifies the identity of a user. Passwords are the most common method, but they are often weak or reused, so many services add multi-factor authentication with a phone or hardware token. Passwords should be stored as salted hashes rather than plain text. Biometric systems use fingerprints or faces. Attackers use phishing to trick users into revealing their credentials.

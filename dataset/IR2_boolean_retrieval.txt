@@ -1,0 +1,3 @@
+Boolean Retrieval
+
+Boolean retrieval answers queries written with the operators AND, OR and NOT. The system retrieves documents that exactly satisfy the logical expression, so there is no ranking of results. Information retrieval research began decades ago, and a library catalogue is a retrieval system built for librarians. Professional searchers such as patent examiners still prefer this model because it gives precise control over the retrieved set. Query processing intersects the postings lists of the query terms, starting with the shortest list to save time.

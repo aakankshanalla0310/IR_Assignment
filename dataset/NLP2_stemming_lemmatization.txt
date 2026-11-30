@@ -1,0 +1,3 @@
+Stemming and Lemmatization
+
+Stemming removes suffixes with heuristic rules, so the Porter stemmer reduces connection, connected and connecting to the same stem. Lemmatization uses a vocabulary and morphological analysis to return the dictionary form of a word, for example turning better into good. Stemmers are fast but may conflate unrelated words, while lemmatizers are more accurate but slower. The choice affects both the vocabulary size and the retrieval quality of a search system.

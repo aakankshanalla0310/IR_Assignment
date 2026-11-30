@@ -1,0 +1,5 @@
+title,sentence_no,sentence
+Network Performance,1,"Network performance is described by bandwidth, latency and packet loss."
+Network Performance,2,"Bandwidth is the maximum amount of data transferred per second, and latency is the delay of a single packet."
+Network Performance,3,Real-time applications such as video conferencing are sensitive to latency and jitter.
+Network Performance,4,"Engineers measure performance with tools that send probe packets, and they use traffic shaping to give priority to important flows."

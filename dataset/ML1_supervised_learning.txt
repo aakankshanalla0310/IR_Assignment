@@ -1,0 +1,3 @@
+Supervised Learning
+
+Supervised learning trains a model on labelled examples. The training algorithm adjusts the parameters so that the predicted labels match the true labels, and the trained model is then evaluated on unseen test data. Classification and regression are the two main supervised tasks. Overfitting happens when a model memorizes the training data and performs badly on new data, so practitioners use cross-validation and regularization to detect it.

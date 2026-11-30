@@ -1,0 +1,3 @@
+Virtualization
+
+Virtualization allows several virtual machines to run on one physical server. A hypervisor allocates CPU, memory and storage to each virtual machine and isolates them from one another. Containers are a lighter alternative that share the host kernel. Virtualized infrastructure improves hardware utilization and makes it easy to move workloads between servers. Cloud providers rely on virtualization to rent resources by the hour.
