@@ -1,0 +1,1374 @@
+{
+ "ablation": [
+  {
+   "pipeline": "0. Raw tokens (case-sensitive, hyphen kept, no stop-word removal)",
+   "vocabulary": 1467,
+   "P@5": 0.30833333333333335,
+   "R@5": 0.9375,
+   "MAP": 0.8405092592592592,
+   "nDCG@5": 0.8877867867796416,
+   "MRR": 0.9305555555555555
+  },
+  {
+   "pipeline": "1. + Lowercasing",
+   "vocabulary": 1342,
+   "P@5": 0.31666666666666665,
+   "R@5": 0.9583333333333334,
+   "MAP": 0.8363425925925926,
+   "nDCG@5": 0.893661947656283,
+   "MRR": 0.9270833333333334
+  },
+  {
+   "pipeline": "2. + Hyphen splitting",
+   "vocabulary": 1342,
+   "P@5": 0.31666666666666665,
+   "R@5": 0.9583333333333334,
+   "MAP": 0.8363425925925926,
+   "nDCG@5": 0.893661947656283,
+   "MRR": 0.9270833333333334
+  },
+  {
+   "pipeline": "3. + Stop-word removal",
+   "vocabulary": 1267,
+   "P@5": 0.31666666666666665,
+   "R@5": 0.9583333333333334,
+   "MAP": 0.8418981481481481,
+   "nDCG@5": 0.8965526094735096,
+   "MRR": 0.9270833333333334
+  },
+  {
+   "pipeline": "4a. + Stemming",
+   "vocabulary": 983,
+   "P@5": 0.3333333333333333,
+   "R@5": 0.986111111111111,
+   "MAP": 0.9527777777777778,
+   "nDCG@5": 0.9741712346041159,
+   "MRR": 1.0
+  },
+  {
+   "pipeline": "4b. + Lemmatization (instead of stemming)",
+   "vocabulary": 1031,
+   "P@5": 0.3333333333333333,
+   "R@5": 0.986111111111111,
+   "MAP": 0.9412037037037037,
+   "nDCG@5": 0.968900127063443,
+   "MRR": 1.0
+  }
+ ],
+ "stemlemma": {
+  "table": [
+   {
+    "method": "No normalization",
+    "vocab_size": 1267.0,
+    "tokens": 2351.0,
+    "P@5": 0.31666666666666665,
+    "R@5": 0.9583333333333334,
+    "MAP": 0.8418981481481481,
+    "nDCG@5": 0.8965526094735096,
+    "MRR": 0.9270833333333334,
+    "prep time (ms)": 2.83930299997337
+   },
+   {
+    "method": "Stemming (Porter)",
+    "vocab_size": 983.0,
+    "tokens": 2351.0,
+    "P@5": 0.3333333333333333,
+    "R@5": 0.986111111111111,
+    "MAP": 0.9527777777777778,
+    "nDCG@5": 0.9741712346041159,
+    "MRR": 1.0,
+    "prep time (ms)": 16.924060999997437
+   },
+   {
+    "method": "Lemmatization (WordNet)",
+    "vocab_size": 1031.0,
+    "tokens": 2351.0,
+    "P@5": 0.3333333333333333,
+    "R@5": 0.986111111111111,
+    "MAP": 0.9412037037037037,
+    "nDCG@5": 0.968900127063443,
+    "MRR": 1.0,
+    "prep time (ms)": 12.220237999997607
+   }
+  ],
+  "per_q": {
+   "none": [
+    {
+     "query": "retrieving documents ranked by relevance",
+     "relevant": 3,
+     "retrieved": 8,
+     "P@5": 0.4,
+     "R@5": 0.6666666666666666,
+     "AP": 0.6666666666666666,
+     "nDCG@5": 0.7653606369886217,
+     "RR": 1.0
+    },
+    {
+     "query": "stemmed words and lemmas",
+     "relevant": 2,
+     "retrieved": 3,
+     "P@5": 0.4,
+     "R@5": 1.0,
+     "AP": 0.5833333333333333,
+     "nDCG@5": 0.6934264036172708,
+     "RR": 0.5
+    },
+    {
+     "query": "trained models learn from labelled data",
+     "relevant": 2,
+     "retrieved": 20,
+     "P@5": 0.4,
+     "R@5": 1.0,
+     "AP": 0.7,
+     "nDCG@5": 0.8503449055347546,
+     "RR": 1.0
+    },
+    {
+     "query": "clustering groups of similar documents",
+     "relevant": 1,
+     "retrieved": 9,
+     "P@5": 0.2,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    },
+    {
+     "query": "encrypted keys and signatures",
+     "relevant": 1,
+     "retrieved": 4,
+     "P@5": 0.2,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    },
+    {
+     "query": "attackers stealing credentials",
+     "relevant": 3,
+     "retrieved": 3,
+     "P@5": 0.4,
+     "R@5": 0.6666666666666666,
+     "AP": 0.6666666666666666,
+     "nDCG@5": 0.7653606369886217,
+     "RR": 1.0
+    },
+    {
+     "query": "scaling servers horizontally",
+     "relevant": 2,
+     "retrieved": 5,
+     "P@5": 0.4,
+     "R@5": 1.0,
+     "AP": 0.7,
+     "nDCG@5": 0.8503449055347546,
+     "RR": 1.0
+    },
+    {
+     "query": "replicated data across nodes",
+     "relevant": 3,
+     "retrieved": 20,
+     "P@5": 0.6,
+     "R@5": 1.0,
+     "AP": 0.8055555555555555,
+     "nDCG@5": 0.9060254355346823,
+     "RR": 1.0
+    },
+    {
+     "query": "tables and SQL queries",
+     "relevant": 2,
+     "retrieved": 13,
+     "P@5": 0.4,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    },
+    {
+     "query": "balanced tree indexes",
+     "relevant": 1,
+     "retrieved": 4,
+     "P@5": 0.2,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    },
+    {
+     "query": "packets routed between networks",
+     "relevant": 2,
+     "retrieved": 8,
+     "P@5": 0.4,
+     "R@5": 1.0,
+     "AP": 0.8333333333333333,
+     "nDCG@5": 0.9197207891481876,
+     "RR": 1.0
+    },
+    {
+     "query": "latency and bandwidth",
+     "relevant": 2,
+     "retrieved": 3,
+     "P@5": 0.4,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    },
+    {
+     "query": "generating electricity from sunlight",
+     "relevant": 2,
+     "retrieved": 3,
+     "P@5": 0.4,
+     "R@5": 1.0,
+     "AP": 0.8333333333333333,
+     "nDCG@5": 0.9197207891481876,
+     "RR": 1.0
+    },
+    {
+     "query": "storing energy in batteries",
+     "relevant": 3,
+     "retrieved": 4,
+     "P@5": 0.4,
+     "R@5": 0.6666666666666666,
+     "AP": 0.6666666666666666,
+     "nDCG@5": 0.7653606369886217,
+     "RR": 1.0
+    },
+    {
+     "query": "patients consulting doctors remotely",
+     "relevant": 1,
+     "retrieved": 4,
+     "P@5": 0.2,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    },
+    {
+     "query": "detecting diseases from images",
+     "relevant": 1,
+     "retrieved": 4,
+     "P@5": 0.2,
+     "R@5": 1.0,
+     "AP": 0.25,
+     "nDCG@5": 0.43067655807339306,
+     "RR": 0.25
+    },
+    {
+     "query": "automated tests for software",
+     "relevant": 1,
+     "retrieved": 6,
+     "P@5": 0.2,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    },
+    {
+     "query": "reviewing changes before merging",
+     "relevant": 2,
+     "retrieved": 4,
+     "P@5": 0.4,
+     "R@5": 1.0,
+     "AP": 0.5,
+     "nDCG@5": 0.6509209298071326,
+     "RR": 0.5
+    },
+    {
+     "query": "translating languages",
+     "relevant": 1,
+     "retrieved": 2,
+     "P@5": 0.2,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    },
+    {
+     "query": "word vectors with similar meanings",
+     "relevant": 1,
+     "retrieved": 5,
+     "P@5": 0.2,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    },
+    {
+     "query": "reducing emissions",
+     "relevant": 1,
+     "retrieved": 1,
+     "P@5": 0.2,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    },
+    {
+     "query": "evaluating precision of ranking",
+     "relevant": 2,
+     "retrieved": 5,
+     "P@5": 0.4,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    },
+    {
+     "query": "agile iterations",
+     "relevant": 1,
+     "retrieved": 1,
+     "P@5": 0.2,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    },
+    {
+     "query": "learning policies from rewards",
+     "relevant": 1,
+     "retrieved": 6,
+     "P@5": 0.2,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    }
+   ],
+   "stem": [
+    {
+     "query": "retrieving documents ranked by relevance",
+     "relevant": 3,
+     "retrieved": 12,
+     "P@5": 0.6,
+     "R@5": 1.0,
+     "AP": 0.9166666666666666,
+     "nDCG@5": 0.9674679834891693,
+     "RR": 1.0
+    },
+    {
+     "query": "stemmed words and lemmas",
+     "relevant": 2,
+     "retrieved": 3,
+     "P@5": 0.4,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    },
+    {
+     "query": "trained models learn from labelled data",
+     "relevant": 2,
+     "retrieved": 20,
+     "P@5": 0.4,
+     "R@5": 1.0,
+     "AP": 0.7,
+     "nDCG@5": 0.8503449055347546,
+     "RR": 1.0
+    },
+    {
+     "query": "clustering groups of similar documents",
+     "relevant": 1,
+     "retrieved": 10,
+     "P@5": 0.2,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    },
+    {
+     "query": "encrypted keys and signatures",
+     "relevant": 1,
+     "retrieved": 6,
+     "P@5": 0.2,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    },
+    {
+     "query": "attackers stealing credentials",
+     "relevant": 3,
+     "retrieved": 4,
+     "P@5": 0.6,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    },
+    {
+     "query": "scaling servers horizontally",
+     "relevant": 2,
+     "retrieved": 6,
+     "P@5": 0.4,
+     "R@5": 1.0,
+     "AP": 0.75,
+     "nDCG@5": 0.8772153153380493,
+     "RR": 1.0
+    },
+    {
+     "query": "replicated data across nodes",
+     "relevant": 3,
+     "retrieved": 20,
+     "P@5": 0.6,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    },
+    {
+     "query": "tables and SQL queries",
+     "relevant": 2,
+     "retrieved": 15,
+     "P@5": 0.4,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    },
+    {
+     "query": "balanced tree indexes",
+     "relevant": 1,
+     "retrieved": 10,
+     "P@5": 0.2,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    },
+    {
+     "query": "packets routed between networks",
+     "relevant": 2,
+     "retrieved": 8,
+     "P@5": 0.4,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    },
+    {
+     "query": "latency and bandwidth",
+     "relevant": 2,
+     "retrieved": 3,
+     "P@5": 0.4,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    },
+    {
+     "query": "generating electricity from sunlight",
+     "relevant": 2,
+     "retrieved": 5,
+     "P@5": 0.4,
+     "R@5": 1.0,
+     "AP": 0.8333333333333333,
+     "nDCG@5": 0.9197207891481876,
+     "RR": 1.0
+    },
+    {
+     "query": "storing energy in batteries",
+     "relevant": 3,
+     "retrieved": 12,
+     "P@5": 0.4,
+     "R@5": 0.6666666666666666,
+     "AP": 0.6666666666666666,
+     "nDCG@5": 0.7653606369886217,
+     "RR": 1.0
+    },
+    {
+     "query": "patients consulting doctors remotely",
+     "relevant": 1,
+     "retrieved": 5,
+     "P@5": 0.2,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    },
+    {
+     "query": "detecting diseases from images",
+     "relevant": 1,
+     "retrieved": 9,
+     "P@5": 0.2,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    },
+    {
+     "query": "automated tests for software",
+     "relevant": 1,
+     "retrieved": 8,
+     "P@5": 0.2,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    },
+    {
+     "query": "reviewing changes before merging",
+     "relevant": 2,
+     "retrieved": 7,
+     "P@5": 0.4,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    },
+    {
+     "query": "translating languages",
+     "relevant": 1,
+     "retrieved": 5,
+     "P@5": 0.2,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    },
+    {
+     "query": "word vectors with similar meanings",
+     "relevant": 1,
+     "retrieved": 8,
+     "P@5": 0.2,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    },
+    {
+     "query": "reducing emissions",
+     "relevant": 1,
+     "retrieved": 10,
+     "P@5": 0.2,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    },
+    {
+     "query": "evaluating precision of ranking",
+     "relevant": 2,
+     "retrieved": 7,
+     "P@5": 0.4,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    },
+    {
+     "query": "agile iterations",
+     "relevant": 1,
+     "retrieved": 1,
+     "P@5": 0.2,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    },
+    {
+     "query": "learning policies from rewards",
+     "relevant": 1,
+     "retrieved": 10,
+     "P@5": 0.2,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    }
+   ],
+   "lemma": [
+    {
+     "query": "retrieving documents ranked by relevance",
+     "relevant": 3,
+     "retrieved": 10,
+     "P@5": 0.6,
+     "R@5": 1.0,
+     "AP": 0.9166666666666666,
+     "nDCG@5": 0.9674679834891693,
+     "RR": 1.0
+    },
+    {
+     "query": "stemmed words and lemmas",
+     "relevant": 2,
+     "retrieved": 3,
+     "P@5": 0.4,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    },
+    {
+     "query": "trained models learn from labelled data",
+     "relevant": 2,
+     "retrieved": 20,
+     "P@5": 0.4,
+     "R@5": 1.0,
+     "AP": 0.7,
+     "nDCG@5": 0.8503449055347546,
+     "RR": 1.0
+    },
+    {
+     "query": "clustering groups of similar documents",
+     "relevant": 1,
+     "retrieved": 10,
+     "P@5": 0.2,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    },
+    {
+     "query": "encrypted keys and signatures",
+     "relevant": 1,
+     "retrieved": 6,
+     "P@5": 0.2,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    },
+    {
+     "query": "attackers stealing credentials",
+     "relevant": 3,
+     "retrieved": 4,
+     "P@5": 0.6,
+     "R@5": 1.0,
+     "AP": 0.8055555555555555,
+     "nDCG@5": 0.9060254355346823,
+     "RR": 1.0
+    },
+    {
+     "query": "scaling servers horizontally",
+     "relevant": 2,
+     "retrieved": 6,
+     "P@5": 0.4,
+     "R@5": 1.0,
+     "AP": 0.8333333333333333,
+     "nDCG@5": 0.9197207891481876,
+     "RR": 1.0
+    },
+    {
+     "query": "replicated data across nodes",
+     "relevant": 3,
+     "retrieved": 20,
+     "P@5": 0.6,
+     "R@5": 1.0,
+     "AP": 0.9166666666666666,
+     "nDCG@5": 0.9674679834891693,
+     "RR": 1.0
+    },
+    {
+     "query": "tables and SQL queries",
+     "relevant": 2,
+     "retrieved": 15,
+     "P@5": 0.4,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    },
+    {
+     "query": "balanced tree indexes",
+     "relevant": 1,
+     "retrieved": 9,
+     "P@5": 0.2,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    },
+    {
+     "query": "packets routed between networks",
+     "relevant": 2,
+     "retrieved": 8,
+     "P@5": 0.4,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    },
+    {
+     "query": "latency and bandwidth",
+     "relevant": 2,
+     "retrieved": 3,
+     "P@5": 0.4,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    },
+    {
+     "query": "generating electricity from sunlight",
+     "relevant": 2,
+     "retrieved": 4,
+     "P@5": 0.4,
+     "R@5": 1.0,
+     "AP": 0.75,
+     "nDCG@5": 0.8772153153380493,
+     "RR": 1.0
+    },
+    {
+     "query": "storing energy in batteries",
+     "relevant": 3,
+     "retrieved": 12,
+     "P@5": 0.4,
+     "R@5": 0.6666666666666666,
+     "AP": 0.6666666666666666,
+     "nDCG@5": 0.7653606369886217,
+     "RR": 1.0
+    },
+    {
+     "query": "patients consulting doctors remotely",
+     "relevant": 1,
+     "retrieved": 4,
+     "P@5": 0.2,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    },
+    {
+     "query": "detecting diseases from images",
+     "relevant": 1,
+     "retrieved": 8,
+     "P@5": 0.2,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    },
+    {
+     "query": "automated tests for software",
+     "relevant": 1,
+     "retrieved": 8,
+     "P@5": 0.2,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    },
+    {
+     "query": "reviewing changes before merging",
+     "relevant": 2,
+     "retrieved": 7,
+     "P@5": 0.4,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    },
+    {
+     "query": "translating languages",
+     "relevant": 1,
+     "retrieved": 5,
+     "P@5": 0.2,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    },
+    {
+     "query": "word vectors with similar meanings",
+     "relevant": 1,
+     "retrieved": 7,
+     "P@5": 0.2,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    },
+    {
+     "query": "reducing emissions",
+     "relevant": 1,
+     "retrieved": 10,
+     "P@5": 0.2,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    },
+    {
+     "query": "evaluating precision of ranking",
+     "relevant": 2,
+     "retrieved": 7,
+     "P@5": 0.4,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    },
+    {
+     "query": "agile iterations",
+     "relevant": 1,
+     "retrieved": 1,
+     "P@5": 0.2,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    },
+    {
+     "query": "learning policies from rewards",
+     "relevant": 1,
+     "retrieved": 10,
+     "P@5": 0.2,
+     "R@5": 1.0,
+     "AP": 1.0,
+     "nDCG@5": 1.0,
+     "RR": 1.0
+    }
+   ]
+  },
+  "k": 5
+ },
+ "phrase": [
+  {
+   "phrase": "search engine optimization",
+   "terms": 3,
+   "biword hits": 2,
+   "positional hits": 1,
+   "false positives": 1,
+   "biword precision": 0.5,
+   "positional precision": 1.0
+  },
+  {
+   "phrase": "machine learning models",
+   "terms": 3,
+   "biword hits": 2,
+   "positional hits": 1,
+   "false positives": 1,
+   "biword precision": 0.5,
+   "positional precision": 1.0
+  },
+  {
+   "phrase": "information retrieval system",
+   "terms": 3,
+   "biword hits": 1,
+   "positional hits": 0,
+   "false positives": 1,
+   "biword precision": 0.0,
+   "positional precision": 1.0
+  },
+  {
+   "phrase": "inverted index",
+   "terms": 2,
+   "biword hits": 1,
+   "positional hits": 1,
+   "false positives": 0,
+   "biword precision": 1.0,
+   "positional precision": 1.0
+  },
+  {
+   "phrase": "search engine",
+   "terms": 2,
+   "biword hits": 4,
+   "positional hits": 4,
+   "false positives": 0,
+   "biword precision": 1.0,
+   "positional precision": 1.0
+  },
+  {
+   "phrase": "deep learning models",
+   "terms": 3,
+   "biword hits": 1,
+   "positional hits": 1,
+   "false positives": 0,
+   "biword precision": 1.0,
+   "positional precision": 1.0
+  },
+  {
+   "phrase": "binary search trees",
+   "terms": 3,
+   "biword hits": 1,
+   "positional hits": 1,
+   "false positives": 0,
+   "biword precision": 1.0,
+   "positional precision": 1.0
+  },
+  {
+   "phrase": "state-of-the-art representations",
+   "terms": 5,
+   "biword hits": 1,
+   "positional hits": 1,
+   "false positives": 0,
+   "biword precision": 1.0,
+   "positional precision": 1.0
+  },
+  {
+   "phrase": "web search engine",
+   "terms": 3,
+   "biword hits": 2,
+   "positional hits": 1,
+   "false positives": 1,
+   "biword precision": 0.5,
+   "positional precision": 1.0
+  },
+  {
+   "phrase": "query optimization step",
+   "terms": 3,
+   "biword hits": 0,
+   "positional hits": 0,
+   "false positives": 0,
+   "biword precision": 1.0,
+   "positional precision": 1.0
+  }
+ ],
+ "wildcard": [
+  {
+   "pattern": "retriev*",
+   "permuterm results": 3,
+   "k-gram candidates": 3,
+   "k-gram results": 3,
+   "agree": "yes"
+  },
+  {
+   "pattern": "*tion",
+   "permuterm results": 46,
+   "k-gram candidates": 46,
+   "k-gram results": 46,
+   "agree": "yes"
+  },
+  {
+   "pattern": "co*ing",
+   "permuterm results": 6,
+   "k-gram candidates": 6,
+   "k-gram results": 6,
+   "agree": "yes"
+  },
+  {
+   "pattern": "s?arch",
+   "permuterm results": null,
+   "k-gram candidates": 1,
+   "k-gram results": 1,
+   "agree": "\u2014"
+  },
+  {
+   "pattern": "*ing",
+   "permuterm results": 74,
+   "k-gram candidates": 74,
+   "k-gram results": 74,
+   "agree": "yes"
+  },
+  {
+   "pattern": "net*k",
+   "permuterm results": 1,
+   "k-gram candidates": 1,
+   "k-gram results": 1,
+   "agree": "yes"
+  },
+  {
+   "pattern": "pre*",
+   "permuterm results": 9,
+   "k-gram candidates": 9,
+   "k-gram results": 9,
+   "agree": "yes"
+  },
+  {
+   "pattern": "*ranking*",
+   "permuterm results": 1,
+   "k-gram candidates": 1,
+   "k-gram results": 1,
+   "agree": "yes"
+  },
+  {
+   "pattern": "dat?",
+   "permuterm results": null,
+   "k-gram candidates": 5,
+   "k-gram results": 1,
+   "agree": "\u2014"
+  },
+  {
+   "pattern": "ind*x",
+   "permuterm results": 1,
+   "k-gram candidates": 1,
+   "k-gram results": 1,
+   "agree": "yes"
+  }
+ ],
+ "dict": {
+  "queries": [
+   {
+    "query": "retrieval",
+    "terms": 1,
+    "BST comparisons": 17,
+    "B-Tree comparisons": 11,
+    "BST search (\u00b5s)": 0.9662760000423986,
+    "B-Tree search (\u00b5s)": 1.2077739999654113,
+    "BST retrieval (\u00b5s)": 4.3746359999659035,
+    "B-Tree retrieval (\u00b5s)": 5.451876000051925
+   },
+   {
+    "query": "inverted index",
+    "terms": 2,
+    "BST comparisons": 19,
+    "B-Tree comparisons": 27,
+    "BST search (\u00b5s)": 1.033332000019982,
+    "B-Tree search (\u00b5s)": 2.480206000029739,
+    "BST retrieval (\u00b5s)": 4.625335999890012,
+    "B-Tree retrieval (\u00b5s)": 6.242479999855277
+   },
+   {
+    "query": "search engine ranking",
+    "terms": 3,
+    "BST comparisons": 34,
+    "B-Tree comparisons": 33,
+    "BST search (\u00b5s)": 1.64533500003472,
+    "B-Tree search (\u00b5s)": 2.984906999984105,
+    "BST retrieval (\u00b5s)": 9.928039999977045,
+    "B-Tree retrieval (\u00b5s)": 14.1975920000732
+   },
+   {
+    "query": "stemming lemmatization",
+    "terms": 2,
+    "BST comparisons": 27,
+    "B-Tree comparisons": 24,
+    "BST search (\u00b5s)": 1.2318180000079337,
+    "B-Tree search (\u00b5s)": 2.600809999989906,
+    "BST retrieval (\u00b5s)": 3.5559519999424083,
+    "B-Tree retrieval (\u00b5s)": 4.519436000009591
+   },
+   {
+    "query": "neural networks training",
+    "terms": 3,
+    "BST comparisons": 44,
+    "B-Tree comparisons": 39,
+    "BST search (\u00b5s)": 3.392667000014171,
+    "B-Tree search (\u00b5s)": 3.6882960000070852,
+    "BST retrieval (\u00b5s)": 8.07904399994186,
+    "B-Tree retrieval (\u00b5s)": 10.455943999886586
+   },
+   {
+    "query": "climate change emissions",
+    "terms": 3,
+    "BST comparisons": 47,
+    "B-Tree comparisons": 47,
+    "BST search (\u00b5s)": 1.97717499997907,
+    "B-Tree search (\u00b5s)": 4.285734000006869,
+    "BST retrieval (\u00b5s)": 5.175647999976718,
+    "B-Tree retrieval (\u00b5s)": 7.453912000073615
+   },
+   {
+    "query": "zzzunknown",
+    "terms": 1,
+    "BST comparisons": 3,
+    "B-Tree comparisons": 9,
+    "BST search (\u00b5s)": 0.23422599997502402,
+    "B-Tree search (\u00b5s)": 1.2456829999791807,
+    "BST retrieval (\u00b5s)": 0.9231640001416963,
+    "B-Tree retrieval (\u00b5s)": 1.8278360000749672
+   },
+   {
+    "query": "postings list compression",
+    "terms": 3,
+    "BST comparisons": 38,
+    "B-Tree comparisons": 36,
+    "BST search (\u00b5s)": 1.797301999999945,
+    "B-Tree search (\u00b5s)": 3.5718039999892426,
+    "BST retrieval (\u00b5s)": 5.846208000093611,
+    "B-Tree retrieval (\u00b5s)": 7.307664000109071
+   },
+   {
+    "query": "query optimization indexes",
+    "terms": 3,
+    "BST comparisons": 33,
+    "B-Tree comparisons": 35,
+    "BST search (\u00b5s)": 1.4347700000030272,
+    "B-Tree search (\u00b5s)": 3.5085569999750987,
+    "BST retrieval (\u00b5s)": 8.948392000093008,
+    "B-Tree retrieval (\u00b5s)": 11.525352000035127
+   },
+   {
+    "query": "encryption keys",
+    "terms": 2,
+    "BST comparisons": 33,
+    "B-Tree comparisons": 29,
+    "BST search (\u00b5s)": 1.602130000037505,
+    "B-Tree search (\u00b5s)": 2.913968000029854,
+    "BST retrieval (\u00b5s)": 5.786436000107642,
+    "B-Tree retrieval (\u00b5s)": 6.640315999902668
+   },
+   {
+    "query": "[random term] layer",
+    "terms": 1,
+    "BST comparisons": 14,
+    "B-Tree comparisons": 13,
+    "BST search (\u00b5s)": 0.7295359999943685,
+    "B-Tree search (\u00b5s)": 1.2679429999593594,
+    "BST retrieval (\u00b5s)": 2.0247439999820926,
+    "B-Tree retrieval (\u00b5s)": 2.894476000165014
+   },
+   {
+    "query": "[random term] toward",
+    "terms": 1,
+    "BST comparisons": 15,
+    "B-Tree comparisons": 13,
+    "BST search (\u00b5s)": 0.7164689999967777,
+    "B-Tree search (\u00b5s)": 1.2333710000120846,
+    "BST retrieval (\u00b5s)": 1.785228000017014,
+    "B-Tree retrieval (\u00b5s)": 2.761971999916568
+   },
+   {
+    "query": "[random term] organ",
+    "terms": 1,
+    "BST comparisons": 14,
+    "B-Tree comparisons": 14,
+    "BST search (\u00b5s)": 0.6799029999910999,
+    "B-Tree search (\u00b5s)": 1.3311069999986103,
+    "BST retrieval (\u00b5s)": 1.8301319998954568,
+    "B-Tree retrieval (\u00b5s)": 3.0377760001556453
+   },
+   {
+    "query": "[random term] throughput",
+    "terms": 1,
+    "BST comparisons": 12,
+    "B-Tree comparisons": 13,
+    "BST search (\u00b5s)": 0.7810189999872819,
+    "B-Tree search (\u00b5s)": 1.2350160000096366,
+    "BST retrieval (\u00b5s)": 1.8922039998869877,
+    "B-Tree retrieval (\u00b5s)": 2.4025960001381463
+   },
+   {
+    "query": "[random term] volum",
+    "terms": 1,
+    "BST comparisons": 3,
+    "B-Tree comparisons": 9,
+    "BST search (\u00b5s)": 0.2244769999606433,
+    "B-Tree search (\u00b5s)": 0.9670119999896087,
+    "BST retrieval (\u00b5s)": 1.4395959999546903,
+    "B-Tree retrieval (\u00b5s)": 2.282100000002174
+   },
+   {
+    "query": "[random term] sodium",
+    "terms": 1,
+    "BST comparisons": 12,
+    "B-Tree comparisons": 14,
+    "BST search (\u00b5s)": 0.6769940000026509,
+    "B-Tree search (\u00b5s)": 1.4058109999837143,
+    "BST retrieval (\u00b5s)": 2.1932080001079157,
+    "B-Tree retrieval (\u00b5s)": 2.8225519999978133
+   },
+   {
+    "query": "[random term] link",
+    "terms": 1,
+    "BST comparisons": 12,
+    "B-Tree comparisons": 15,
+    "BST search (\u00b5s)": 0.535678000005646,
+    "B-Tree search (\u00b5s)": 1.358223000011094,
+    "BST retrieval (\u00b5s)": 2.800636000074519,
+    "B-Tree retrieval (\u00b5s)": 4.2786599999544705
+   },
+   {
+    "query": "[random term] later",
+    "terms": 1,
+    "BST comparisons": 13,
+    "B-Tree comparisons": 13,
+    "BST search (\u00b5s)": 1.0540669999841157,
+    "B-Tree search (\u00b5s)": 1.279861999989862,
+    "BST retrieval (\u00b5s)": 1.900912000110111,
+    "B-Tree retrieval (\u00b5s)": 2.6542719999724795
+   },
+   {
+    "query": "[random term] metal",
+    "terms": 1,
+    "BST comparisons": 11,
+    "B-Tree comparisons": 15,
+    "BST search (\u00b5s)": 0.5155720000402653,
+    "B-Tree search (\u00b5s)": 1.554318999978932,
+    "BST retrieval (\u00b5s)": 1.6556399998535198,
+    "B-Tree retrieval (\u00b5s)": 2.721504000191999
+   },
+   {
+    "query": "[random term] tf",
+    "terms": 1,
+    "BST comparisons": 14,
+    "B-Tree comparisons": 14,
+    "BST search (\u00b5s)": 0.6435290000013083,
+    "B-Tree search (\u00b5s)": 1.3428949999934048,
+    "BST retrieval (\u00b5s)": 1.898047999929986,
+    "B-Tree retrieval (\u00b5s)": 2.4614040000869863
+   }
+  ],
+  "order": "first appearance in corpus",
+  "t": 4,
+  "height": [
+   22,
+   5
+  ],
+  "avg_cmp": [
+   13.106815869786368,
+   13.287894201424212
+  ],
+  "build": [
+   0.0010456059999910394,
+   0.002989120999984607
+  ]
+ },
+ "scaling": [
+  {
+   "vocab size": 1000,
+   "insertion order": "random",
+   "BST height": 20,
+   "B-Tree height": 4,
+   "BST avg comparisons": 12.324,
+   "B-Tree avg comparisons": 13.062,
+   "BST avg search (\u00b5s)": 0.646856666662643,
+   "B-Tree avg search (\u00b5s)": 1.1871586666529765,
+   "BST build (ms)": 1.0940050000272095,
+   "B-Tree build (ms)": 2.8009299999780524
+  },
+  {
+   "vocab size": 5000,
+   "insertion order": "random",
+   "BST height": 30,
+   "B-Tree height": 5,
+   "BST avg comparisons": 15.08,
+   "B-Tree avg comparisons": 16.318,
+   "BST avg search (\u00b5s)": 0.9070793333118369,
+   "B-Tree avg search (\u00b5s)": 1.7704440000064399,
+   "BST build (ms)": 5.5939760000001115,
+   "B-Tree build (ms)": 18.498598999997284
+  },
+  {
+   "vocab size": 10000,
+   "insertion order": "random",
+   "BST height": 30,
+   "B-Tree height": 6,
+   "BST avg comparisons": 17.04,
+   "B-Tree avg comparisons": 17.68,
+   "BST avg search (\u00b5s)": 1.132720000024771,
+   "B-Tree avg search (\u00b5s)": 2.1354166666848564,
+   "BST build (ms)": 13.523144999965098,
+   "B-Tree build (ms)": 41.99844800001529
+  },
+  {
+   "vocab size": 1000,
+   "insertion order": "sorted",
+   "BST height": 1000,
+   "B-Tree height": 5,
+   "BST avg comparisons": 509.808,
+   "B-Tree avg comparisons": 12.854,
+   "BST avg search (\u00b5s)": 23.048281333331033,
+   "B-Tree avg search (\u00b5s)": 1.397803999983201,
+   "BST build (ms)": 20.028701999990517,
+   "B-Tree build (ms)": 2.4863470000013876
+  },
+  {
+   "vocab size": 5000,
+   "insertion order": "sorted",
+   "BST height": 5000,
+   "B-Tree height": 6,
+   "BST avg comparisons": 2515.896,
+   "B-Tree avg comparisons": 16.092,
+   "BST avg search (\u00b5s)": 131.34774866667462,
+   "B-Tree avg search (\u00b5s)": 2.9454246666773543,
+   "BST build (ms)": 529.9204879999593,
+   "B-Tree build (ms)": 16.4308689999757
+  },
+  {
+   "vocab size": 10000,
+   "insertion order": "sorted",
+   "BST height": 10000,
+   "B-Tree height": 7,
+   "BST avg comparisons": 4999.398,
+   "B-Tree avg comparisons": 17.662,
+   "BST avg search (\u00b5s)": 266.91998199999034,
+   "B-Tree avg search (\u00b5s)": 2.389294666651646,
+   "BST build (ms)": 2380.6043680000357,
+   "B-Tree build (ms)": 35.63386299998683
+  }
+ ],
+ "tolerant": {
+  "spelling": [
+   {
+    "method": "Edit distance (brute force)",
+    "test typos": 148,
+    "top-1 accuracy": 0.9324324324324325,
+    "top-3 accuracy": 1.0,
+    "avg time (ms)": 22.67387768243277
+   },
+   {
+    "method": "K-gram + edit distance",
+    "test typos": 148,
+    "top-1 accuracy": 0.9324324324324325,
+    "top-3 accuracy": 1.0,
+    "avg time (ms)": 1.213708027029731
+   },
+   {
+    "method": "Soundex (phonetic)",
+    "test typos": 148,
+    "top-1 accuracy": 0.5135135135135135,
+    "top-3 accuracy": 0.527027027027027,
+    "avg time (ms)": 0.08156757432417992
+   }
+  ],
+  "n": 148,
+  "avg_cand": 24.56081081081081,
+  "e2e": {
+   "clean": 0.9527777777777778,
+   "typo": 0.9060185185185187,
+   "corrected": 0.9261574074074074
+  },
+  "examples": [
+   [
+    "performs",
+    "pefrorms",
+    "swap"
+   ],
+   [
+    "efficient",
+    "effticient",
+    "ins"
+   ],
+   [
+    "retrieval",
+    "retrdieval",
+    "ins"
+   ],
+   [
+    "benefit",
+    "benepit",
+    "sub"
+   ],
+   [
+    "classification",
+    "classifiaction",
+    "swap"
+   ],
+   [
+    "worms",
+    "weorms",
+    "ins"
+   ],
+   [
+    "conflate",
+    "conflake",
+    "sub"
+   ],
+   [
+    "reads",
+    "rewads",
+    "ins"
+   ],
+   [
+    "caching",
+    "cachig",
+    "del"
+   ],
+   [
+    "upward",
+    "upqard",
+    "sub"
+   ],
+   [
+    "hyphenated",
+    "hypwhenated",
+    "ins"
+   ],
+   [
+    "availability",
+    "availabilkty",
+    "sub"
+   ]
+  ]
+ }
+}

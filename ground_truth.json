@@ -1,0 +1,91 @@
+{
+  "retrieving documents ranked by relevance": [
+    "IR3_ranked_retrieval_tfidf.pdf",
+    "IR4_evaluation_precision_recall.docx",
+    "IR5_web_search_ranking.xlsx"
+  ],
+  "stemmed words and lemmas": [
+    "NLP1_tokenization.txt",
+    "NLP2_stemming_lemmatization.txt"
+  ],
+  "trained models learn from labelled data": [
+    "ML1_supervised_learning.txt",
+    "ML2_neural_networks.txt"
+  ],
+  "clustering groups of similar documents": [
+    "ML3_unsupervised_clustering.pdf"
+  ],
+  "encrypted keys and signatures": [
+    "S1_encryption.txt"
+  ],
+  "attackers stealing credentials": [
+    "S2_authentication.txt",
+    "S3_malware.pdf",
+    "S4_network_security.docx"
+  ],
+  "scaling servers horizontally": [
+    "C5_scalability.csv",
+    "C3_serverless.pdf"
+  ],
+  "replicated data across nodes": [
+    "C4_distributed_systems.docx",
+    "DB3_nosql.pdf",
+    "C2_cloud_storage.txt"
+  ],
+  "tables and SQL queries": [
+    "DB1_relational_databases.txt",
+    "DB5_query_optimization.xlsx"
+  ],
+  "balanced tree indexes": [
+    "DB2_b_tree_indexes.txt"
+  ],
+  "packets routed between networks": [
+    "N1_tcp_ip.txt",
+    "N2_routing.txt"
+  ],
+  "latency and bandwidth": [
+    "N5_network_performance.csv",
+    "N4_http_web.docx"
+  ],
+  "generating electricity from sunlight": [
+    "E1_solar.txt",
+    "E5_smart_grid.xlsx"
+  ],
+  "storing energy in batteries": [
+    "E3_batteries.pdf",
+    "E1_solar.txt",
+    "E5_smart_grid.xlsx"
+  ],
+  "patients consulting doctors remotely": [
+    "H3_telemedicine.pdf"
+  ],
+  "detecting diseases from images": [
+    "H2_medical_imaging.txt"
+  ],
+  "automated tests for software": [
+    "SE2_testing.txt"
+  ],
+  "reviewing changes before merging": [
+    "SE5_code_review.csv",
+    "SE3_version_control.pdf"
+  ],
+  "translating languages": [
+    "NLP5_machine_translation.xlsx"
+  ],
+  "word vectors with similar meanings": [
+    "NLP3_word_embeddings.pdf"
+  ],
+  "reducing emissions": [
+    "E4_climate_change.docx"
+  ],
+  "evaluating precision of ranking": [
+    "IR4_evaluation_precision_recall.docx",
+    "ML4_model_evaluation.docx"
+  ],
+  "agile iterations": [
+    "SE1_agile.txt"
+  ],
+  "learning policies from rewards": [
+    "ML5_reinforcement_learning.csv"
+  ]
+}
